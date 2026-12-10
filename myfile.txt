@@ -1,2 +1,8 @@
+<<<<<<< HEAD
 My Git Lab
 Work in Progress
+=======
+This is my first Git Lab
+Work in Progress
+I am Still Here
+>>>>>>> 6ebdb2a7d81c653d5fb5212f87e061bb0ad4735b
